@@ -1,0 +1,784 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 54;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		0C80B921A6F3F58F76C31292 /* libPods-LegacyNativeViewDemo.a in Frameworks */ = {isa = PBXBuildFile; fileRef = 5DCACB8F33CDC322A6C60F78 /* libPods-LegacyNativeViewDemo.a */; };
+		13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB51A68108700A75B9A /* Images.xcassets */; };
+		1A479F0C30318D4600FCEEA3 /* ConstraintMakerRelatable+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE130318D4600FCEEA3 /* ConstraintMakerRelatable+Extensions.swift */; };
+		1A479F0D30318D4600FCEEA3 /* ConstraintLayoutGuide.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED630318D4600FCEEA3 /* ConstraintLayoutGuide.swift */; };
+		1A479F0E30318D4600FCEEA3 /* Cell.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF430318D4600FCEEA3 /* Cell.swift */; };
+		1A479F0F30318D4600FCEEA3 /* SpreadsheetViewDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0830318D4600FCEEA3 /* SpreadsheetViewDelegate.swift */; };
+		1A479F1030318D4600FCEEA3 /* Debugging.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EEB30318D4600FCEEA3 /* Debugging.swift */; };
+		1A479F1130318D4600FCEEA3 /* SpreadsheetView+UIViewHierarchy.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0630318D4600FCEEA3 /* SpreadsheetView+UIViewHierarchy.swift */; };
+		1A479F1230318D4600FCEEA3 /* ConstraintMaker.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EDB30318D4600FCEEA3 /* ConstraintMaker.swift */; };
+		1A479F1330318D4600FCEEA3 /* Typealiases.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EEE30318D4600FCEEA3 /* Typealiases.swift */; };
+		1A479F1430318D4600FCEEA3 /* SpreadsheetView+Layout.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0130318D4600FCEEA3 /* SpreadsheetView+Layout.swift */; };
+		1A479F1530318D4600FCEEA3 /* CellRange.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF530318D4600FCEEA3 /* CellRange.swift */; };
+		1A479F1630318D4600FCEEA3 /* ConstraintOffsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE330318D4600FCEEA3 /* ConstraintOffsetTarget.swift */; };
+		1A479F1730318D4600FCEEA3 /* ConstraintRelatableTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE630318D4600FCEEA3 /* ConstraintRelatableTarget.swift */; };
+		1A479F1830318D4600FCEEA3 /* CircularScrolling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF630318D4600FCEEA3 /* CircularScrolling.swift */; };
+		1A479F1930318D4600FCEEA3 /* LayoutConstraintItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EED30318D4600FCEEA3 /* LayoutConstraintItem.swift */; };
+		1A479F1A30318D4600FCEEA3 /* ConstraintMakerFinalizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EDE30318D4600FCEEA3 /* ConstraintMakerFinalizable.swift */; };
+		1A479F1B30318D4600FCEEA3 /* ConstraintLayoutSupport.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED930318D4600FCEEA3 /* ConstraintLayoutSupport.swift */; };
+		1A479F1C30318D4600FCEEA3 /* ConstraintMakerEditable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EDC30318D4600FCEEA3 /* ConstraintMakerEditable.swift */; };
+		1A479F1D30318D4600FCEEA3 /* SpreadsheetView+CirclularScrolling.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0030318D4600FCEEA3 /* SpreadsheetView+CirclularScrolling.swift */; };
+		1A479F1E30318D4600FCEEA3 /* ConstraintDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED230318D4600FCEEA3 /* ConstraintDSL.swift */; };
+		1A479F1F30318D4600FCEEA3 /* SpreadsheetViewDataSource.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0730318D4600FCEEA3 /* SpreadsheetViewDataSource.swift */; };
+		1A479F2030318D4600FCEEA3 /* ConstraintConfig.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ECD30318D4600FCEEA3 /* ConstraintConfig.swift */; };
+		1A479F2130318D4600FCEEA3 /* Location.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EFA30318D4600FCEEA3 /* Location.swift */; };
+		1A479F2230318D4600FCEEA3 /* ConstraintMakerPrioritizable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EDF30318D4600FCEEA3 /* ConstraintMakerPrioritizable.swift */; };
+		1A479F2330318D4600FCEEA3 /* Constraint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ECB30318D4600FCEEA3 /* Constraint.swift */; };
+		1A479F2430318D4600FCEEA3 /* LayoutEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF930318D4600FCEEA3 /* LayoutEngine.swift */; };
+		1A479F2530318D4600FCEEA3 /* ScrollPosition.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EFC30318D4600FCEEA3 /* ScrollPosition.swift */; };
+		1A479F2630318D4600FCEEA3 /* ConstraintDirectionalInsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED130318D4600FCEEA3 /* ConstraintDirectionalInsetTarget.swift */; };
+		1A479F2730318D4600FCEEA3 /* ScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EFD30318D4600FCEEA3 /* ScrollView.swift */; };
+		1A479F2830318D4600FCEEA3 /* ConstraintPriority.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE430318D4600FCEEA3 /* ConstraintPriority.swift */; };
+		1A479F2930318D4600FCEEA3 /* Array+BinarySearch.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF230318D4600FCEEA3 /* Array+BinarySearch.swift */; };
+		1A479F2A30318D4600FCEEA3 /* ConstraintView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE830318D4600FCEEA3 /* ConstraintView.swift */; };
+		1A479F2B30318D4600FCEEA3 /* Gridlines.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF730318D4600FCEEA3 /* Gridlines.swift */; };
+		1A479F2C30318D4600FCEEA3 /* ConstraintDescription.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ECF30318D4600FCEEA3 /* ConstraintDescription.swift */; };
+		1A479F2D30318D4600FCEEA3 /* ConstraintConstantTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ECE30318D4600FCEEA3 /* ConstraintConstantTarget.swift */; };
+		1A479F2E30318D4600FCEEA3 /* ConstraintView+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE930318D4600FCEEA3 /* ConstraintView+Extensions.swift */; };
+		1A479F2F30318D4600FCEEA3 /* ConstraintInsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED330318D4600FCEEA3 /* ConstraintInsets.swift */; };
+		1A479F3030318D4600FCEEA3 /* ConstraintMakerRelatable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE030318D4600FCEEA3 /* ConstraintMakerRelatable.swift */; };
+		1A479F3130318D4600FCEEA3 /* ConstraintLayoutGuideDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED830318D4600FCEEA3 /* ConstraintLayoutGuideDSL.swift */; };
+		1A479F3230318D4600FCEEA3 /* ConstraintMakerExtendable.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EDD30318D4600FCEEA3 /* ConstraintMakerExtendable.swift */; };
+		1A479F3330318D4600FCEEA3 /* SpreadsheetView+UIScrollViewDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0430318D4600FCEEA3 /* SpreadsheetView+UIScrollViewDelegate.swift */; };
+		1A479F3430318D4600FCEEA3 /* ConstraintDirectionalInsets.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED030318D4600FCEEA3 /* ConstraintDirectionalInsets.swift */; };
+		1A479F3530318D4600FCEEA3 /* UILayoutSupport+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EEF30318D4600FCEEA3 /* UILayoutSupport+Extensions.swift */; };
+		1A479F3630318D4600FCEEA3 /* ConstraintLayoutGuide+Extensions.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED730318D4600FCEEA3 /* ConstraintLayoutGuide+Extensions.swift */; };
+		1A479F3730318D4600FCEEA3 /* SpreadsheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EFF30318D4600FCEEA3 /* SpreadsheetView.swift */; };
+		1A479F3830318D4600FCEEA3 /* IndexPath+Column.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF830318D4600FCEEA3 /* IndexPath+Column.swift */; };
+		1A479F3930318D4600FCEEA3 /* Borders.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF330318D4600FCEEA3 /* Borders.swift */; };
+		1A479F3A30318D4600FCEEA3 /* LayoutConstraint.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EEC30318D4600FCEEA3 /* LayoutConstraint.swift */; };
+		1A479F3B30318D4600FCEEA3 /* ConstraintAttributes.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ECC30318D4600FCEEA3 /* ConstraintAttributes.swift */; };
+		1A479F3C30318D4600FCEEA3 /* SpreadsheetView+UISnapshotting.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0530318D4600FCEEA3 /* SpreadsheetView+UISnapshotting.swift */; };
+		1A479F3D30318D4600FCEEA3 /* ConstraintViewDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EEA30318D4600FCEEA3 /* ConstraintViewDSL.swift */; };
+		1A479F3E30318D4600FCEEA3 /* ReuseQueue.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EFB30318D4600FCEEA3 /* ReuseQueue.swift */; };
+		1A479F3F30318D4600FCEEA3 /* ConstraintMultiplierTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE230318D4600FCEEA3 /* ConstraintMultiplierTarget.swift */; };
+		1A479F4030318D4600FCEEA3 /* ConstraintPriorityTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE530318D4600FCEEA3 /* ConstraintPriorityTarget.swift */; };
+		1A479F4130318D4600FCEEA3 /* SpreadsheetView+Touches.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0230318D4600FCEEA3 /* SpreadsheetView+Touches.swift */; };
+		1A479F4230318D4600FCEEA3 /* ConstraintLayoutSupportDSL.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EDA30318D4600FCEEA3 /* ConstraintLayoutSupportDSL.swift */; };
+		1A479F4330318D4600FCEEA3 /* ConstraintInsetTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED430318D4600FCEEA3 /* ConstraintInsetTarget.swift */; };
+		1A479F4430318D4600FCEEA3 /* ConstraintItem.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479ED530318D4600FCEEA3 /* ConstraintItem.swift */; };
+		1A479F4530318D4600FCEEA3 /* SpreadsheetView+UIScrollView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479F0330318D4600FCEEA3 /* SpreadsheetView+UIScrollView.swift */; };
+		1A479F4630318D4600FCEEA3 /* ConstraintRelation.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EE730318D4600FCEEA3 /* ConstraintRelation.swift */; };
+		1A479F4730318D4600FCEEA3 /* Address.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1A479EF130318D4600FCEEA3 /* Address.swift */; };
+		597E5922841F9CA70D7D4E0E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
+		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
+		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
+		A10000000000000000000001 /* LegacyGreetingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* LegacyGreetingView.swift */; };
+		A10000000000000000000002 /* LegacyGreetingViewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* LegacyGreetingViewManager.swift */; };
+		A10000000000000000000003 /* LegacyGreetingViewManager.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* LegacyGreetingViewManager.m */; };
+		B20000000000000000000001 /* LegacySpreadsheetCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000011 /* LegacySpreadsheetCell.swift */; };
+		B20000000000000000000002 /* LegacySpreadsheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000012 /* LegacySpreadsheetView.swift */; };
+		B20000000000000000000003 /* LegacySpreadsheetViewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000013 /* LegacySpreadsheetViewManager.swift */; };
+		B20000000000000000000004 /* LegacySpreadsheetViewManager.m in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000014 /* LegacySpreadsheetViewManager.m */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		13B07F961A680F5B00A75B9A /* LegacyNativeViewDemo.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = LegacyNativeViewDemo.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		13B07FB51A68108700A75B9A /* Images.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; name = Images.xcassets; path = LegacyNativeViewDemo/Images.xcassets; sourceTree = "<group>"; };
+		13B07FB61A68108700A75B9A /* Info.plist */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = Info.plist; path = LegacyNativeViewDemo/Info.plist; sourceTree = "<group>"; };
+		13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = text.plist.xml; name = PrivacyInfo.xcprivacy; path = LegacyNativeViewDemo/PrivacyInfo.xcprivacy; sourceTree = "<group>"; };
+		1A479ECB30318D4600FCEEA3 /* Constraint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Constraint.swift; sourceTree = "<group>"; };
+		1A479ECC30318D4600FCEEA3 /* ConstraintAttributes.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintAttributes.swift; sourceTree = "<group>"; };
+		1A479ECD30318D4600FCEEA3 /* ConstraintConfig.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintConfig.swift; sourceTree = "<group>"; };
+		1A479ECE30318D4600FCEEA3 /* ConstraintConstantTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintConstantTarget.swift; sourceTree = "<group>"; };
+		1A479ECF30318D4600FCEEA3 /* ConstraintDescription.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintDescription.swift; sourceTree = "<group>"; };
+		1A479ED030318D4600FCEEA3 /* ConstraintDirectionalInsets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintDirectionalInsets.swift; sourceTree = "<group>"; };
+		1A479ED130318D4600FCEEA3 /* ConstraintDirectionalInsetTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintDirectionalInsetTarget.swift; sourceTree = "<group>"; };
+		1A479ED230318D4600FCEEA3 /* ConstraintDSL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintDSL.swift; sourceTree = "<group>"; };
+		1A479ED330318D4600FCEEA3 /* ConstraintInsets.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintInsets.swift; sourceTree = "<group>"; };
+		1A479ED430318D4600FCEEA3 /* ConstraintInsetTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintInsetTarget.swift; sourceTree = "<group>"; };
+		1A479ED530318D4600FCEEA3 /* ConstraintItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintItem.swift; sourceTree = "<group>"; };
+		1A479ED630318D4600FCEEA3 /* ConstraintLayoutGuide.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintLayoutGuide.swift; sourceTree = "<group>"; };
+		1A479ED730318D4600FCEEA3 /* ConstraintLayoutGuide+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConstraintLayoutGuide+Extensions.swift"; sourceTree = "<group>"; };
+		1A479ED830318D4600FCEEA3 /* ConstraintLayoutGuideDSL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintLayoutGuideDSL.swift; sourceTree = "<group>"; };
+		1A479ED930318D4600FCEEA3 /* ConstraintLayoutSupport.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintLayoutSupport.swift; sourceTree = "<group>"; };
+		1A479EDA30318D4600FCEEA3 /* ConstraintLayoutSupportDSL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintLayoutSupportDSL.swift; sourceTree = "<group>"; };
+		1A479EDB30318D4600FCEEA3 /* ConstraintMaker.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMaker.swift; sourceTree = "<group>"; };
+		1A479EDC30318D4600FCEEA3 /* ConstraintMakerEditable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMakerEditable.swift; sourceTree = "<group>"; };
+		1A479EDD30318D4600FCEEA3 /* ConstraintMakerExtendable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMakerExtendable.swift; sourceTree = "<group>"; };
+		1A479EDE30318D4600FCEEA3 /* ConstraintMakerFinalizable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMakerFinalizable.swift; sourceTree = "<group>"; };
+		1A479EDF30318D4600FCEEA3 /* ConstraintMakerPrioritizable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMakerPrioritizable.swift; sourceTree = "<group>"; };
+		1A479EE030318D4600FCEEA3 /* ConstraintMakerRelatable.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMakerRelatable.swift; sourceTree = "<group>"; };
+		1A479EE130318D4600FCEEA3 /* ConstraintMakerRelatable+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConstraintMakerRelatable+Extensions.swift"; sourceTree = "<group>"; };
+		1A479EE230318D4600FCEEA3 /* ConstraintMultiplierTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintMultiplierTarget.swift; sourceTree = "<group>"; };
+		1A479EE330318D4600FCEEA3 /* ConstraintOffsetTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintOffsetTarget.swift; sourceTree = "<group>"; };
+		1A479EE430318D4600FCEEA3 /* ConstraintPriority.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintPriority.swift; sourceTree = "<group>"; };
+		1A479EE530318D4600FCEEA3 /* ConstraintPriorityTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintPriorityTarget.swift; sourceTree = "<group>"; };
+		1A479EE630318D4600FCEEA3 /* ConstraintRelatableTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintRelatableTarget.swift; sourceTree = "<group>"; };
+		1A479EE730318D4600FCEEA3 /* ConstraintRelation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintRelation.swift; sourceTree = "<group>"; };
+		1A479EE830318D4600FCEEA3 /* ConstraintView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintView.swift; sourceTree = "<group>"; };
+		1A479EE930318D4600FCEEA3 /* ConstraintView+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "ConstraintView+Extensions.swift"; sourceTree = "<group>"; };
+		1A479EEA30318D4600FCEEA3 /* ConstraintViewDSL.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConstraintViewDSL.swift; sourceTree = "<group>"; };
+		1A479EEB30318D4600FCEEA3 /* Debugging.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Debugging.swift; sourceTree = "<group>"; };
+		1A479EEC30318D4600FCEEA3 /* LayoutConstraint.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutConstraint.swift; sourceTree = "<group>"; };
+		1A479EED30318D4600FCEEA3 /* LayoutConstraintItem.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutConstraintItem.swift; sourceTree = "<group>"; };
+		1A479EEE30318D4600FCEEA3 /* Typealiases.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Typealiases.swift; sourceTree = "<group>"; };
+		1A479EEF30318D4600FCEEA3 /* UILayoutSupport+Extensions.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "UILayoutSupport+Extensions.swift"; sourceTree = "<group>"; };
+		1A479EF130318D4600FCEEA3 /* Address.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Address.swift; sourceTree = "<group>"; };
+		1A479EF230318D4600FCEEA3 /* Array+BinarySearch.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Array+BinarySearch.swift"; sourceTree = "<group>"; };
+		1A479EF330318D4600FCEEA3 /* Borders.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Borders.swift; sourceTree = "<group>"; };
+		1A479EF430318D4600FCEEA3 /* Cell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Cell.swift; sourceTree = "<group>"; };
+		1A479EF530318D4600FCEEA3 /* CellRange.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CellRange.swift; sourceTree = "<group>"; };
+		1A479EF630318D4600FCEEA3 /* CircularScrolling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CircularScrolling.swift; sourceTree = "<group>"; };
+		1A479EF730318D4600FCEEA3 /* Gridlines.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Gridlines.swift; sourceTree = "<group>"; };
+		1A479EF830318D4600FCEEA3 /* IndexPath+Column.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "IndexPath+Column.swift"; sourceTree = "<group>"; };
+		1A479EF930318D4600FCEEA3 /* LayoutEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LayoutEngine.swift; sourceTree = "<group>"; };
+		1A479EFA30318D4600FCEEA3 /* Location.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Location.swift; sourceTree = "<group>"; };
+		1A479EFB30318D4600FCEEA3 /* ReuseQueue.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ReuseQueue.swift; sourceTree = "<group>"; };
+		1A479EFC30318D4600FCEEA3 /* ScrollPosition.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollPosition.swift; sourceTree = "<group>"; };
+		1A479EFD30318D4600FCEEA3 /* ScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScrollView.swift; sourceTree = "<group>"; };
+		1A479EFE30318D4600FCEEA3 /* SpreadsheetView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; path = SpreadsheetView.h; sourceTree = "<group>"; };
+		1A479EFF30318D4600FCEEA3 /* SpreadsheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpreadsheetView.swift; sourceTree = "<group>"; };
+		1A479F0030318D4600FCEEA3 /* SpreadsheetView+CirclularScrolling.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+CirclularScrolling.swift"; sourceTree = "<group>"; };
+		1A479F0130318D4600FCEEA3 /* SpreadsheetView+Layout.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+Layout.swift"; sourceTree = "<group>"; };
+		1A479F0230318D4600FCEEA3 /* SpreadsheetView+Touches.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+Touches.swift"; sourceTree = "<group>"; };
+		1A479F0330318D4600FCEEA3 /* SpreadsheetView+UIScrollView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+UIScrollView.swift"; sourceTree = "<group>"; };
+		1A479F0430318D4600FCEEA3 /* SpreadsheetView+UIScrollViewDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+UIScrollViewDelegate.swift"; sourceTree = "<group>"; };
+		1A479F0530318D4600FCEEA3 /* SpreadsheetView+UISnapshotting.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+UISnapshotting.swift"; sourceTree = "<group>"; };
+		1A479F0630318D4600FCEEA3 /* SpreadsheetView+UIViewHierarchy.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "SpreadsheetView+UIViewHierarchy.swift"; sourceTree = "<group>"; };
+		1A479F0730318D4600FCEEA3 /* SpreadsheetViewDataSource.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpreadsheetViewDataSource.swift; sourceTree = "<group>"; };
+		1A479F0830318D4600FCEEA3 /* SpreadsheetViewDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SpreadsheetViewDelegate.swift; sourceTree = "<group>"; };
+		3B4392A12AC88292D35C810B /* Pods-LegacyNativeViewDemo.debug.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LegacyNativeViewDemo.debug.xcconfig"; path = "Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo.debug.xcconfig"; sourceTree = "<group>"; };
+		5709B34CF0A7D63546082F79 /* Pods-LegacyNativeViewDemo.release.xcconfig */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.xcconfig; name = "Pods-LegacyNativeViewDemo.release.xcconfig"; path = "Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo.release.xcconfig"; sourceTree = "<group>"; };
+		5DCACB8F33CDC322A6C60F78 /* libPods-LegacyNativeViewDemo.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-LegacyNativeViewDemo.a"; sourceTree = BUILT_PRODUCTS_DIR; };
+		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = LegacyNativeViewDemo/AppDelegate.swift; sourceTree = "<group>"; };
+		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LegacyNativeViewDemo/LaunchScreen.storyboard; sourceTree = "<group>"; };
+		A10000000000000000000011 /* LegacyGreetingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacyGreetingView.swift; path = LegacyNativeViewDemo/LegacyGreetingView.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 /* LegacyGreetingViewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacyGreetingViewManager.swift; path = LegacyNativeViewDemo/LegacyGreetingViewManager.swift; sourceTree = "<group>"; };
+		A10000000000000000000013 /* LegacyGreetingViewManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = LegacyGreetingViewManager.m; path = LegacyNativeViewDemo/LegacyGreetingViewManager.m; sourceTree = "<group>"; };
+		B20000000000000000000011 /* LegacySpreadsheetCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacySpreadsheetCell.swift; path = LegacyNativeViewDemo/LegacySpreadsheetCell.swift; sourceTree = "<group>"; };
+		B20000000000000000000012 /* LegacySpreadsheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacySpreadsheetView.swift; path = LegacyNativeViewDemo/LegacySpreadsheetView.swift; sourceTree = "<group>"; };
+		B20000000000000000000013 /* LegacySpreadsheetViewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacySpreadsheetViewManager.swift; path = LegacyNativeViewDemo/LegacySpreadsheetViewManager.swift; sourceTree = "<group>"; };
+		B20000000000000000000014 /* LegacySpreadsheetViewManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = LegacySpreadsheetViewManager.m; path = LegacyNativeViewDemo/LegacySpreadsheetViewManager.m; sourceTree = "<group>"; };
+		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		13B07F8C1A680F5B00A75B9A /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				0C80B921A6F3F58F76C31292 /* libPods-LegacyNativeViewDemo.a in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		13B07FAE1A68108700A75B9A /* LegacyNativeViewDemo */ = {
+			isa = PBXGroup;
+			children = (
+				13B07FB51A68108700A75B9A /* Images.xcassets */,
+				761780EC2CA45674006654EE /* AppDelegate.swift */,
+				A10000000000000000000011 /* LegacyGreetingView.swift */,
+				A10000000000000000000012 /* LegacyGreetingViewManager.swift */,
+				A10000000000000000000013 /* LegacyGreetingViewManager.m */,
+				B20000000000000000000011 /* LegacySpreadsheetCell.swift */,
+				B20000000000000000000012 /* LegacySpreadsheetView.swift */,
+				B20000000000000000000013 /* LegacySpreadsheetViewManager.swift */,
+				B20000000000000000000014 /* LegacySpreadsheetViewManager.m */,
+				13B07FB61A68108700A75B9A /* Info.plist */,
+				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
+				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
+				1A479F0B30318D4600FCEEA3 /* ThirdParty */,
+			);
+			name = LegacyNativeViewDemo;
+			sourceTree = "<group>";
+		};
+		1A479EF030318D4600FCEEA3 /* SnapKitSources */ = {
+			isa = PBXGroup;
+			children = (
+				1A479ECB30318D4600FCEEA3 /* Constraint.swift */,
+				1A479ECC30318D4600FCEEA3 /* ConstraintAttributes.swift */,
+				1A479ECD30318D4600FCEEA3 /* ConstraintConfig.swift */,
+				1A479ECE30318D4600FCEEA3 /* ConstraintConstantTarget.swift */,
+				1A479ECF30318D4600FCEEA3 /* ConstraintDescription.swift */,
+				1A479ED030318D4600FCEEA3 /* ConstraintDirectionalInsets.swift */,
+				1A479ED130318D4600FCEEA3 /* ConstraintDirectionalInsetTarget.swift */,
+				1A479ED230318D4600FCEEA3 /* ConstraintDSL.swift */,
+				1A479ED330318D4600FCEEA3 /* ConstraintInsets.swift */,
+				1A479ED430318D4600FCEEA3 /* ConstraintInsetTarget.swift */,
+				1A479ED530318D4600FCEEA3 /* ConstraintItem.swift */,
+				1A479ED630318D4600FCEEA3 /* ConstraintLayoutGuide.swift */,
+				1A479ED730318D4600FCEEA3 /* ConstraintLayoutGuide+Extensions.swift */,
+				1A479ED830318D4600FCEEA3 /* ConstraintLayoutGuideDSL.swift */,
+				1A479ED930318D4600FCEEA3 /* ConstraintLayoutSupport.swift */,
+				1A479EDA30318D4600FCEEA3 /* ConstraintLayoutSupportDSL.swift */,
+				1A479EDB30318D4600FCEEA3 /* ConstraintMaker.swift */,
+				1A479EDC30318D4600FCEEA3 /* ConstraintMakerEditable.swift */,
+				1A479EDD30318D4600FCEEA3 /* ConstraintMakerExtendable.swift */,
+				1A479EDE30318D4600FCEEA3 /* ConstraintMakerFinalizable.swift */,
+				1A479EDF30318D4600FCEEA3 /* ConstraintMakerPrioritizable.swift */,
+				1A479EE030318D4600FCEEA3 /* ConstraintMakerRelatable.swift */,
+				1A479EE130318D4600FCEEA3 /* ConstraintMakerRelatable+Extensions.swift */,
+				1A479EE230318D4600FCEEA3 /* ConstraintMultiplierTarget.swift */,
+				1A479EE330318D4600FCEEA3 /* ConstraintOffsetTarget.swift */,
+				1A479EE430318D4600FCEEA3 /* ConstraintPriority.swift */,
+				1A479EE530318D4600FCEEA3 /* ConstraintPriorityTarget.swift */,
+				1A479EE630318D4600FCEEA3 /* ConstraintRelatableTarget.swift */,
+				1A479EE730318D4600FCEEA3 /* ConstraintRelation.swift */,
+				1A479EE830318D4600FCEEA3 /* ConstraintView.swift */,
+				1A479EE930318D4600FCEEA3 /* ConstraintView+Extensions.swift */,
+				1A479EEA30318D4600FCEEA3 /* ConstraintViewDSL.swift */,
+				1A479EEB30318D4600FCEEA3 /* Debugging.swift */,
+				1A479EEC30318D4600FCEEA3 /* LayoutConstraint.swift */,
+				1A479EED30318D4600FCEEA3 /* LayoutConstraintItem.swift */,
+				1A479EEE30318D4600FCEEA3 /* Typealiases.swift */,
+				1A479EEF30318D4600FCEEA3 /* UILayoutSupport+Extensions.swift */,
+			);
+			path = SnapKitSources;
+			sourceTree = "<group>";
+		};
+		1A479F0930318D4600FCEEA3 /* Sources */ = {
+			isa = PBXGroup;
+			children = (
+				1A479EF130318D4600FCEEA3 /* Address.swift */,
+				1A479EF230318D4600FCEEA3 /* Array+BinarySearch.swift */,
+				1A479EF330318D4600FCEEA3 /* Borders.swift */,
+				1A479EF430318D4600FCEEA3 /* Cell.swift */,
+				1A479EF530318D4600FCEEA3 /* CellRange.swift */,
+				1A479EF630318D4600FCEEA3 /* CircularScrolling.swift */,
+				1A479EF730318D4600FCEEA3 /* Gridlines.swift */,
+				1A479EF830318D4600FCEEA3 /* IndexPath+Column.swift */,
+				1A479EF930318D4600FCEEA3 /* LayoutEngine.swift */,
+				1A479EFA30318D4600FCEEA3 /* Location.swift */,
+				1A479EFB30318D4600FCEEA3 /* ReuseQueue.swift */,
+				1A479EFC30318D4600FCEEA3 /* ScrollPosition.swift */,
+				1A479EFD30318D4600FCEEA3 /* ScrollView.swift */,
+				1A479EFE30318D4600FCEEA3 /* SpreadsheetView.h */,
+				1A479EFF30318D4600FCEEA3 /* SpreadsheetView.swift */,
+				1A479F0030318D4600FCEEA3 /* SpreadsheetView+CirclularScrolling.swift */,
+				1A479F0130318D4600FCEEA3 /* SpreadsheetView+Layout.swift */,
+				1A479F0230318D4600FCEEA3 /* SpreadsheetView+Touches.swift */,
+				1A479F0330318D4600FCEEA3 /* SpreadsheetView+UIScrollView.swift */,
+				1A479F0430318D4600FCEEA3 /* SpreadsheetView+UIScrollViewDelegate.swift */,
+				1A479F0530318D4600FCEEA3 /* SpreadsheetView+UISnapshotting.swift */,
+				1A479F0630318D4600FCEEA3 /* SpreadsheetView+UIViewHierarchy.swift */,
+				1A479F0730318D4600FCEEA3 /* SpreadsheetViewDataSource.swift */,
+				1A479F0830318D4600FCEEA3 /* SpreadsheetViewDelegate.swift */,
+			);
+			path = Sources;
+			sourceTree = "<group>";
+		};
+		1A479F0A30318D4600FCEEA3 /* SpreadsheetView */ = {
+			isa = PBXGroup;
+			children = (
+				1A479F0930318D4600FCEEA3 /* Sources */,
+			);
+			path = SpreadsheetView;
+			sourceTree = "<group>";
+		};
+		1A479F0B30318D4600FCEEA3 /* ThirdParty */ = {
+			isa = PBXGroup;
+			children = (
+				1A479EF030318D4600FCEEA3 /* SnapKitSources */,
+				1A479F0A30318D4600FCEEA3 /* SpreadsheetView */,
+			);
+			path = ThirdParty;
+			sourceTree = "<group>";
+		};
+		2D16E6871FA4F8E400B85C8A /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				ED297162215061F000B7C4FE /* JavaScriptCore.framework */,
+				5DCACB8F33CDC322A6C60F78 /* libPods-LegacyNativeViewDemo.a */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		832341AE1AAA6A7D00B99B32 /* Libraries */ = {
+			isa = PBXGroup;
+			children = (
+			);
+			name = Libraries;
+			sourceTree = "<group>";
+		};
+		83CBB9F61A601CBA00E9B192 = {
+			isa = PBXGroup;
+			children = (
+				13B07FAE1A68108700A75B9A /* LegacyNativeViewDemo */,
+				832341AE1AAA6A7D00B99B32 /* Libraries */,
+				83CBBA001A601CBA00E9B192 /* Products */,
+				2D16E6871FA4F8E400B85C8A /* Frameworks */,
+				BBD78D7AC51CEA395F1C20DB /* Pods */,
+			);
+			indentWidth = 2;
+			sourceTree = "<group>";
+			tabWidth = 2;
+			usesTabs = 0;
+		};
+		83CBBA001A601CBA00E9B192 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				13B07F961A680F5B00A75B9A /* LegacyNativeViewDemo.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		BBD78D7AC51CEA395F1C20DB /* Pods */ = {
+			isa = PBXGroup;
+			children = (
+				3B4392A12AC88292D35C810B /* Pods-LegacyNativeViewDemo.debug.xcconfig */,
+				5709B34CF0A7D63546082F79 /* Pods-LegacyNativeViewDemo.release.xcconfig */,
+			);
+			path = Pods;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		13B07F861A680F5B00A75B9A /* LegacyNativeViewDemo */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "LegacyNativeViewDemo" */;
+			buildPhases = (
+				C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */,
+				13B07F871A680F5B00A75B9A /* Sources */,
+				13B07F8C1A680F5B00A75B9A /* Frameworks */,
+				13B07F8E1A680F5B00A75B9A /* Resources */,
+				00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */,
+				00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */,
+				E235C05ADACE081382539298 /* [CP] Copy Pods Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = LegacyNativeViewDemo;
+			productName = LegacyNativeViewDemo;
+			productReference = 13B07F961A680F5B00A75B9A /* LegacyNativeViewDemo.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		83CBB9F71A601CBA00E9B192 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1210;
+				TargetAttributes = {
+					13B07F861A680F5B00A75B9A = {
+						LastSwiftMigration = 1120;
+					};
+				};
+			};
+			buildConfigurationList = 83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "LegacyNativeViewDemo" */;
+			compatibilityVersion = "Xcode 12.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 83CBB9F61A601CBA00E9B192;
+			productRefGroup = 83CBBA001A601CBA00E9B192 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				13B07F861A680F5B00A75B9A /* LegacyNativeViewDemo */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		13B07F8E1A680F5B00A75B9A /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */,
+				13B07FBF1A68108700A75B9A /* Images.xcassets in Resources */,
+				597E5922841F9CA70D7D4E0E /* PrivacyInfo.xcprivacy in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXShellScriptBuildPhase section */
+		00DD1BFF1BD5951E006B06BC /* Bundle React Native code and images */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputPaths = (
+				"$(SRCROOT)/.xcode.env.local",
+				"$(SRCROOT)/.xcode.env",
+			);
+			name = "Bundle React Native code and images";
+			outputPaths = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "set -e\n\nWITH_ENVIRONMENT=\"$REACT_NATIVE_PATH/scripts/xcode/with-environment.sh\"\nREACT_NATIVE_XCODE=\"$REACT_NATIVE_PATH/scripts/react-native-xcode.sh\"\n\n/bin/sh -c \"$WITH_ENVIRONMENT $REACT_NATIVE_XCODE\"\n";
+		};
+		00EEFC60759A1932668264C0 /* [CP] Embed Pods Frameworks */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo-frameworks-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Embed Pods Frameworks";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo-frameworks-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo-frameworks.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+		C38B50BA6285516D6DCD4F65 /* [CP] Check Pods Manifest.lock */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+			);
+			inputPaths = (
+				"${PODS_PODFILE_DIR_PATH}/Podfile.lock",
+				"${PODS_ROOT}/Manifest.lock",
+			);
+			name = "[CP] Check Pods Manifest.lock";
+			outputFileListPaths = (
+			);
+			outputPaths = (
+				"$(DERIVED_FILE_DIR)/Pods-LegacyNativeViewDemo-checkManifestLockResult.txt",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "diff \"${PODS_PODFILE_DIR_PATH}/Podfile.lock\" \"${PODS_ROOT}/Manifest.lock\" > /dev/null\nif [ $? != 0 ] ; then\n    # print error to STDERR\n    echo \"error: The sandbox is not in sync with the Podfile.lock. Run 'pod install' or update your CocoaPods installation.\" >&2\n    exit 1\nfi\n# This output is used by Xcode 'outputs' to avoid re-running this script phase.\necho \"SUCCESS\" > \"${SCRIPT_OUTPUT_FILE_0}\"\n";
+			showEnvVarsInLog = 0;
+		};
+		E235C05ADACE081382539298 /* [CP] Copy Pods Resources */ = {
+			isa = PBXShellScriptBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			inputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo-resources-${CONFIGURATION}-input-files.xcfilelist",
+			);
+			name = "[CP] Copy Pods Resources";
+			outputFileListPaths = (
+				"${PODS_ROOT}/Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo-resources-${CONFIGURATION}-output-files.xcfilelist",
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+			shellPath = /bin/sh;
+			shellScript = "\"${PODS_ROOT}/Target Support Files/Pods-LegacyNativeViewDemo/Pods-LegacyNativeViewDemo-resources.sh\"\n";
+			showEnvVarsInLog = 0;
+		};
+/* End PBXShellScriptBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		13B07F871A680F5B00A75B9A /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				1A479F0C30318D4600FCEEA3 /* ConstraintMakerRelatable+Extensions.swift in Sources */,
+				1A479F0D30318D4600FCEEA3 /* ConstraintLayoutGuide.swift in Sources */,
+				1A479F0E30318D4600FCEEA3 /* Cell.swift in Sources */,
+				1A479F0F30318D4600FCEEA3 /* SpreadsheetViewDelegate.swift in Sources */,
+				1A479F1030318D4600FCEEA3 /* Debugging.swift in Sources */,
+				1A479F1130318D4600FCEEA3 /* SpreadsheetView+UIViewHierarchy.swift in Sources */,
+				1A479F1230318D4600FCEEA3 /* ConstraintMaker.swift in Sources */,
+				1A479F1330318D4600FCEEA3 /* Typealiases.swift in Sources */,
+				1A479F1430318D4600FCEEA3 /* SpreadsheetView+Layout.swift in Sources */,
+				1A479F1530318D4600FCEEA3 /* CellRange.swift in Sources */,
+				1A479F1630318D4600FCEEA3 /* ConstraintOffsetTarget.swift in Sources */,
+				1A479F1730318D4600FCEEA3 /* ConstraintRelatableTarget.swift in Sources */,
+				1A479F1830318D4600FCEEA3 /* CircularScrolling.swift in Sources */,
+				1A479F1930318D4600FCEEA3 /* LayoutConstraintItem.swift in Sources */,
+				1A479F1A30318D4600FCEEA3 /* ConstraintMakerFinalizable.swift in Sources */,
+				1A479F1B30318D4600FCEEA3 /* ConstraintLayoutSupport.swift in Sources */,
+				1A479F1C30318D4600FCEEA3 /* ConstraintMakerEditable.swift in Sources */,
+				1A479F1D30318D4600FCEEA3 /* SpreadsheetView+CirclularScrolling.swift in Sources */,
+				1A479F1E30318D4600FCEEA3 /* ConstraintDSL.swift in Sources */,
+				1A479F1F30318D4600FCEEA3 /* SpreadsheetViewDataSource.swift in Sources */,
+				1A479F2030318D4600FCEEA3 /* ConstraintConfig.swift in Sources */,
+				1A479F2130318D4600FCEEA3 /* Location.swift in Sources */,
+				1A479F2230318D4600FCEEA3 /* ConstraintMakerPrioritizable.swift in Sources */,
+				1A479F2330318D4600FCEEA3 /* Constraint.swift in Sources */,
+				1A479F2430318D4600FCEEA3 /* LayoutEngine.swift in Sources */,
+				1A479F2530318D4600FCEEA3 /* ScrollPosition.swift in Sources */,
+				1A479F2630318D4600FCEEA3 /* ConstraintDirectionalInsetTarget.swift in Sources */,
+				1A479F2730318D4600FCEEA3 /* ScrollView.swift in Sources */,
+				1A479F2830318D4600FCEEA3 /* ConstraintPriority.swift in Sources */,
+				1A479F2930318D4600FCEEA3 /* Array+BinarySearch.swift in Sources */,
+				1A479F2A30318D4600FCEEA3 /* ConstraintView.swift in Sources */,
+				1A479F2B30318D4600FCEEA3 /* Gridlines.swift in Sources */,
+				1A479F2C30318D4600FCEEA3 /* ConstraintDescription.swift in Sources */,
+				1A479F2D30318D4600FCEEA3 /* ConstraintConstantTarget.swift in Sources */,
+				1A479F2E30318D4600FCEEA3 /* ConstraintView+Extensions.swift in Sources */,
+				1A479F2F30318D4600FCEEA3 /* ConstraintInsets.swift in Sources */,
+				1A479F3030318D4600FCEEA3 /* ConstraintMakerRelatable.swift in Sources */,
+				1A479F3130318D4600FCEEA3 /* ConstraintLayoutGuideDSL.swift in Sources */,
+				1A479F3230318D4600FCEEA3 /* ConstraintMakerExtendable.swift in Sources */,
+				1A479F3330318D4600FCEEA3 /* SpreadsheetView+UIScrollViewDelegate.swift in Sources */,
+				1A479F3430318D4600FCEEA3 /* ConstraintDirectionalInsets.swift in Sources */,
+				1A479F3530318D4600FCEEA3 /* UILayoutSupport+Extensions.swift in Sources */,
+				1A479F3630318D4600FCEEA3 /* ConstraintLayoutGuide+Extensions.swift in Sources */,
+				1A479F3730318D4600FCEEA3 /* SpreadsheetView.swift in Sources */,
+				1A479F3830318D4600FCEEA3 /* IndexPath+Column.swift in Sources */,
+				1A479F3930318D4600FCEEA3 /* Borders.swift in Sources */,
+				1A479F3A30318D4600FCEEA3 /* LayoutConstraint.swift in Sources */,
+				1A479F3B30318D4600FCEEA3 /* ConstraintAttributes.swift in Sources */,
+				1A479F3C30318D4600FCEEA3 /* SpreadsheetView+UISnapshotting.swift in Sources */,
+				1A479F3D30318D4600FCEEA3 /* ConstraintViewDSL.swift in Sources */,
+				1A479F3E30318D4600FCEEA3 /* ReuseQueue.swift in Sources */,
+				1A479F3F30318D4600FCEEA3 /* ConstraintMultiplierTarget.swift in Sources */,
+				1A479F4030318D4600FCEEA3 /* ConstraintPriorityTarget.swift in Sources */,
+				1A479F4130318D4600FCEEA3 /* SpreadsheetView+Touches.swift in Sources */,
+				1A479F4230318D4600FCEEA3 /* ConstraintLayoutSupportDSL.swift in Sources */,
+				1A479F4330318D4600FCEEA3 /* ConstraintInsetTarget.swift in Sources */,
+				1A479F4430318D4600FCEEA3 /* ConstraintItem.swift in Sources */,
+				1A479F4530318D4600FCEEA3 /* SpreadsheetView+UIScrollView.swift in Sources */,
+				1A479F4630318D4600FCEEA3 /* ConstraintRelation.swift in Sources */,
+				1A479F4730318D4600FCEEA3 /* Address.swift in Sources */,
+				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
+				A10000000000000000000001 /* LegacyGreetingView.swift in Sources */,
+				A10000000000000000000002 /* LegacyGreetingViewManager.swift in Sources */,
+				A10000000000000000000003 /* LegacyGreetingViewManager.m in Sources */,
+				B20000000000000000000001 /* LegacySpreadsheetCell.swift in Sources */,
+				B20000000000000000000002 /* LegacySpreadsheetView.swift in Sources */,
+				B20000000000000000000003 /* LegacySpreadsheetViewManager.swift in Sources */,
+				B20000000000000000000004 /* LegacySpreadsheetViewManager.m in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		13B07F941A680F5B00A75B9A /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 3B4392A12AC88292D35C810B /* Pods-LegacyNativeViewDemo.debug.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q72VKM4XVS;
+				ENABLE_BITCODE = NO;
+				INFOPLIST_FILE = LegacyNativeViewDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = LegacyNativeViewDemo;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Debug;
+		};
+		13B07F951A680F5B00A75B9A /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = 5709B34CF0A7D63546082F79 /* Pods-LegacyNativeViewDemo.release.xcconfig */;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CLANG_ENABLE_MODULES = YES;
+				CURRENT_PROJECT_VERSION = 1;
+				DEVELOPMENT_TEAM = Q72VKM4XVS;
+				INFOPLIST_FILE = LegacyNativeViewDemo/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					"-ObjC",
+					"-lc++",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "org.reactjs.native.example.$(PRODUCT_NAME:rfc1034identifier)";
+				PRODUCT_NAME = LegacyNativeViewDemo;
+				SWIFT_VERSION = 5.0;
+				VERSIONING_SYSTEM = "apple-generic";
+			};
+			name = Release;
+		};
+		83CBBA201A601CBA00E9B192 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_SYMBOLS_PRIVATE_EXTERN = NO;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
+				USE_HERMES = true;
+			};
+			name = Debug;
+		};
+		83CBBA211A601CBA00E9B192 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_LOCALIZABILITY_NONLOCALIZED = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "c++20";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				"CODE_SIGN_IDENTITY[sdk=iphoneos*]" = "iPhone Developer";
+				COPY_PHASE_STRIP = YES;
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				"EXCLUDED_ARCHS[sdk=iphonesimulator*]" = "";
+				GCC_C_LANGUAGE_STANDARD = gnu99;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.1;
+				LD_RUNPATH_SEARCH_PATHS = (
+					/usr/lib/swift,
+					"$(inherited)",
+				);
+				LIBRARY_SEARCH_PATHS = (
+					"\"$(SDKROOT)/usr/lib/swift\"",
+					"\"$(TOOLCHAIN_DIR)/usr/lib/swift/$(PLATFORM_NAME)\"",
+					"\"$(inherited)\"",
+				);
+				MTL_ENABLE_DEBUG_INFO = NO;
+				OTHER_CPLUSPLUSFLAGS = (
+					"$(OTHER_CFLAGS)",
+					"-DFOLLY_NO_CONFIG",
+					"-DFOLLY_MOBILE=1",
+					"-DFOLLY_USE_LIBCPP=1",
+					"-DFOLLY_CFG_NO_COROUTINES=1",
+					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
+				);
+				OTHER_LDFLAGS = "$(inherited)  ";
+				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
+				SDKROOT = iphoneos;
+				USE_HERMES = true;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		13B07F931A680F5B00A75B9A /* Build configuration list for PBXNativeTarget "LegacyNativeViewDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				13B07F941A680F5B00A75B9A /* Debug */,
+				13B07F951A680F5B00A75B9A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		83CBB9FA1A601CBA00E9B192 /* Build configuration list for PBXProject "LegacyNativeViewDemo" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				83CBBA201A601CBA00E9B192 /* Debug */,
+				83CBBA211A601CBA00E9B192 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 83CBB9F71A601CBA00E9B192 /* Project object */;
+}
