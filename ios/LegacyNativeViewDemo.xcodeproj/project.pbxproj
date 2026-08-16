@@ -72,13 +72,11 @@
 		597E5922841F9CA70D7D4E0E /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = 13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */; };
 		761780ED2CA45674006654EE /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 761780EC2CA45674006654EE /* AppDelegate.swift */; };
 		81AB9BB82411601600AC10FF /* LaunchScreen.storyboard in Resources */ = {isa = PBXBuildFile; fileRef = 81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */; };
-		A10000000000000000000001 /* LegacyGreetingView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* LegacyGreetingView.swift */; };
-		A10000000000000000000002 /* LegacyGreetingViewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012 /* LegacyGreetingViewManager.swift */; };
-		A10000000000000000000003 /* LegacyGreetingViewManager.m in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* LegacyGreetingViewManager.m */; };
-		B20000000000000000000001 /* LegacySpreadsheetCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000011 /* LegacySpreadsheetCell.swift */; };
-		B20000000000000000000002 /* LegacySpreadsheetView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000012 /* LegacySpreadsheetView.swift */; };
-		B20000000000000000000003 /* LegacySpreadsheetViewManager.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000013 /* LegacySpreadsheetViewManager.swift */; };
-		B20000000000000000000004 /* LegacySpreadsheetViewManager.m in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000014 /* LegacySpreadsheetViewManager.m */; };
+		A10000000000000000000001 /* GreetingContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011 /* GreetingContentView.swift */; };
+		A10000000000000000000002 /* RCTGreetingView.mm in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013 /* RCTGreetingView.mm */; };
+		B20000000000000000000001 /* SpreadsheetCell.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000011 /* SpreadsheetCell.swift */; };
+		B20000000000000000000002 /* SpreadsheetContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000012 /* SpreadsheetContentView.swift */; };
+		B20000000000000000000003 /* RCTSpreadsheetView.mm in Sources */ = {isa = PBXBuildFile; fileRef = B20000000000000000000014 /* RCTSpreadsheetView.mm */; };
 /* End PBXBuildFile section */
 
 /* Begin PBXFileReference section */
@@ -152,13 +150,13 @@
 		5DCACB8F33CDC322A6C60F78 /* libPods-LegacyNativeViewDemo.a */ = {isa = PBXFileReference; explicitFileType = archive.ar; includeInIndex = 0; path = "libPods-LegacyNativeViewDemo.a"; sourceTree = BUILT_PRODUCTS_DIR; };
 		761780EC2CA45674006654EE /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = AppDelegate.swift; path = LegacyNativeViewDemo/AppDelegate.swift; sourceTree = "<group>"; };
 		81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */ = {isa = PBXFileReference; fileEncoding = 4; lastKnownFileType = file.storyboard; name = LaunchScreen.storyboard; path = LegacyNativeViewDemo/LaunchScreen.storyboard; sourceTree = "<group>"; };
-		A10000000000000000000011 /* LegacyGreetingView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacyGreetingView.swift; path = LegacyNativeViewDemo/LegacyGreetingView.swift; sourceTree = "<group>"; };
-		A10000000000000000000012 /* LegacyGreetingViewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacyGreetingViewManager.swift; path = LegacyNativeViewDemo/LegacyGreetingViewManager.swift; sourceTree = "<group>"; };
-		A10000000000000000000013 /* LegacyGreetingViewManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = LegacyGreetingViewManager.m; path = LegacyNativeViewDemo/LegacyGreetingViewManager.m; sourceTree = "<group>"; };
-		B20000000000000000000011 /* LegacySpreadsheetCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacySpreadsheetCell.swift; path = LegacyNativeViewDemo/LegacySpreadsheetCell.swift; sourceTree = "<group>"; };
-		B20000000000000000000012 /* LegacySpreadsheetView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacySpreadsheetView.swift; path = LegacyNativeViewDemo/LegacySpreadsheetView.swift; sourceTree = "<group>"; };
-		B20000000000000000000013 /* LegacySpreadsheetViewManager.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = LegacySpreadsheetViewManager.swift; path = LegacyNativeViewDemo/LegacySpreadsheetViewManager.swift; sourceTree = "<group>"; };
-		B20000000000000000000014 /* LegacySpreadsheetViewManager.m */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.objc; name = LegacySpreadsheetViewManager.m; path = LegacyNativeViewDemo/LegacySpreadsheetViewManager.m; sourceTree = "<group>"; };
+		A10000000000000000000011 /* GreetingContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = GreetingContentView.swift; path = LegacyNativeViewDemo/GreetingContentView.swift; sourceTree = "<group>"; };
+		A10000000000000000000012 /* RCTGreetingView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RCTGreetingView.h; path = LegacyNativeViewDemo/RCTGreetingView.h; sourceTree = "<group>"; };
+		A10000000000000000000013 /* RCTGreetingView.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = RCTGreetingView.mm; path = LegacyNativeViewDemo/RCTGreetingView.mm; sourceTree = "<group>"; };
+		B20000000000000000000011 /* SpreadsheetCell.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpreadsheetCell.swift; path = LegacyNativeViewDemo/SpreadsheetCell.swift; sourceTree = "<group>"; };
+		B20000000000000000000012 /* SpreadsheetContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = SpreadsheetContentView.swift; path = LegacyNativeViewDemo/SpreadsheetContentView.swift; sourceTree = "<group>"; };
+		B20000000000000000000013 /* RCTSpreadsheetView.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = RCTSpreadsheetView.h; path = LegacyNativeViewDemo/RCTSpreadsheetView.h; sourceTree = "<group>"; };
+		B20000000000000000000014 /* RCTSpreadsheetView.mm */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.cpp.objcpp; name = RCTSpreadsheetView.mm; path = LegacyNativeViewDemo/RCTSpreadsheetView.mm; sourceTree = "<group>"; };
 		ED297162215061F000B7C4FE /* JavaScriptCore.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = JavaScriptCore.framework; path = System/Library/Frameworks/JavaScriptCore.framework; sourceTree = SDKROOT; };
 /* End PBXFileReference section */
 
@@ -179,13 +177,13 @@
 			children = (
 				13B07FB51A68108700A75B9A /* Images.xcassets */,
 				761780EC2CA45674006654EE /* AppDelegate.swift */,
-				A10000000000000000000011 /* LegacyGreetingView.swift */,
-				A10000000000000000000012 /* LegacyGreetingViewManager.swift */,
-				A10000000000000000000013 /* LegacyGreetingViewManager.m */,
-				B20000000000000000000011 /* LegacySpreadsheetCell.swift */,
-				B20000000000000000000012 /* LegacySpreadsheetView.swift */,
-				B20000000000000000000013 /* LegacySpreadsheetViewManager.swift */,
-				B20000000000000000000014 /* LegacySpreadsheetViewManager.m */,
+				A10000000000000000000011 /* GreetingContentView.swift */,
+				A10000000000000000000012 /* RCTGreetingView.h */,
+				A10000000000000000000013 /* RCTGreetingView.mm */,
+				B20000000000000000000011 /* SpreadsheetCell.swift */,
+				B20000000000000000000012 /* SpreadsheetContentView.swift */,
+				B20000000000000000000013 /* RCTSpreadsheetView.h */,
+				B20000000000000000000014 /* RCTSpreadsheetView.mm */,
 				13B07FB61A68108700A75B9A /* Info.plist */,
 				81AB9BB72411601600AC10FF /* LaunchScreen.storyboard */,
 				13B07FB81A68108700A75B9A /* PrivacyInfo.xcprivacy */,
@@ -542,13 +540,11 @@
 				1A479F4630318D4600FCEEA3 /* ConstraintRelation.swift in Sources */,
 				1A479F4730318D4600FCEEA3 /* Address.swift in Sources */,
 				761780ED2CA45674006654EE /* AppDelegate.swift in Sources */,
-				A10000000000000000000001 /* LegacyGreetingView.swift in Sources */,
-				A10000000000000000000002 /* LegacyGreetingViewManager.swift in Sources */,
-				A10000000000000000000003 /* LegacyGreetingViewManager.m in Sources */,
-				B20000000000000000000001 /* LegacySpreadsheetCell.swift in Sources */,
-				B20000000000000000000002 /* LegacySpreadsheetView.swift in Sources */,
-				B20000000000000000000003 /* LegacySpreadsheetViewManager.swift in Sources */,
-				B20000000000000000000004 /* LegacySpreadsheetViewManager.m in Sources */,
+				A10000000000000000000001 /* GreetingContentView.swift in Sources */,
+				A10000000000000000000002 /* RCTGreetingView.mm in Sources */,
+				B20000000000000000000001 /* SpreadsheetCell.swift in Sources */,
+				B20000000000000000000002 /* SpreadsheetContentView.swift in Sources */,
+				B20000000000000000000003 /* RCTSpreadsheetView.mm in Sources */,
 			);
 			runOnlyForDeploymentPostprocessing = 0;
 		};
@@ -680,7 +676,10 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "$(inherited) DEBUG";
@@ -749,7 +748,10 @@
 					"-DFOLLY_CFG_NO_COROUTINES=1",
 					"-DFOLLY_HAVE_CLOCK_GETTIME=1",
 				);
-				OTHER_LDFLAGS = "$(inherited)  ";
+				OTHER_LDFLAGS = (
+					"$(inherited)",
+					" ",
+				);
 				REACT_NATIVE_PATH = "${PODS_ROOT}/../../node_modules/react-native";
 				SDKROOT = iphoneos;
 				USE_HERMES = true;

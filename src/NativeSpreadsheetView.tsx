@@ -1,5 +1,10 @@
-import type {HostComponent, ViewProps} from 'react-native';
-import {requireNativeComponent} from 'react-native';
+import {useMemo} from 'react';
+import type {ViewProps} from 'react-native';
+import FabricSpreadsheetView, {
+  type NativeCellPressEvent,
+  type NativeSpreadsheetCell,
+  type NativeSpreadsheetConfig,
+} from '../specs/SpreadsheetViewNativeComponent';
 
 export type SpreadsheetCellValue = string | number | boolean | null;
 
@@ -36,8 +41,59 @@ export interface NativeSpreadsheetViewProps extends ViewProps {
   onCellPress?: (event: {nativeEvent: SpreadsheetCellPressEvent}) => void;
 }
 
-const NativeSpreadsheetView = requireNativeComponent<NativeSpreadsheetViewProps>(
-  'LegacySpreadsheetView',
-) as HostComponent<NativeSpreadsheetViewProps>;
+function encodeCell(value: SpreadsheetCellValue): NativeSpreadsheetCell {
+  if (value === null) {
+    return {value: '', valueType: 'null'};
+  }
+
+  return {value: String(value), valueType: typeof value};
+}
+
+function decodeCell(event: NativeCellPressEvent): SpreadsheetCellValue {
+  switch (event.valueType) {
+    case 'null':
+      return null;
+    case 'number':
+      return Number(event.value);
+    case 'boolean':
+      return event.value === 'true';
+    default:
+      return event.value;
+  }
+}
+
+function NativeSpreadsheetView({
+  data,
+  config,
+  onCellPress,
+  ...viewProps
+}: NativeSpreadsheetViewProps) {
+  const nativeData = useMemo(
+    () => data.map(row => row.map(encodeCell)),
+    [data],
+  );
+
+  return (
+    <FabricSpreadsheetView
+      {...viewProps}
+      data={nativeData}
+      config={config as NativeSpreadsheetConfig}
+      onCellPress={
+        onCellPress
+          ? event => {
+              const nativeEvent = event.nativeEvent;
+              onCellPress({
+                nativeEvent: {
+                  row: nativeEvent.row,
+                  column: nativeEvent.column,
+                  value: decodeCell(nativeEvent),
+                },
+              });
+            }
+          : undefined
+      }
+    />
+  );
+}
 
 export default NativeSpreadsheetView;

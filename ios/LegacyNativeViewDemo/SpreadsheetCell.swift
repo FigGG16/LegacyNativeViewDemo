@@ -1,6 +1,6 @@
 import UIKit
 
-final class LegacySpreadsheetCell: Cell {
+final class SpreadsheetCell: Cell {
   let titleLabel = UILabel()
 
   override init(frame: CGRect) {

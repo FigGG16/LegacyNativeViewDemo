@@ -36,5 +36,16 @@
   },
   "engines": {
     "node": ">=18"
+  },
+  "codegenConfig": {
+    "name": "LegacyNativeViewDemoSpec",
+    "type": "components",
+    "jsSrcsDir": "specs",
+    "ios": {
+      "componentProvider": {
+        "RNSpreadsheetView": "RCTSpreadsheetView",
+        "RNGreetingView": "RCTGreetingView"
+      }
+    }
   }
 }

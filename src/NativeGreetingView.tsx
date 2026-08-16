@@ -1,5 +1,5 @@
-import type {HostComponent, ViewProps} from 'react-native';
-import {requireNativeComponent} from 'react-native';
+import type {ViewProps} from 'react-native';
+import FabricGreetingView from '../specs/GreetingViewNativeComponent';
 
 type NativePressEvent = {
   count: number;
@@ -10,8 +10,4 @@ export interface NativeGreetingViewProps extends ViewProps {
   onPress?: (event: {nativeEvent: NativePressEvent}) => void;
 }
 
-const NativeGreetingView = requireNativeComponent<NativeGreetingViewProps>(
-  'LegacyGreetingView',
-) as HostComponent<NativeGreetingViewProps>;
-
-export default NativeGreetingView;
+export default FabricGreetingView;

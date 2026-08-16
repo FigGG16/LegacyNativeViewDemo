@@ -1,20 +1,26 @@
 import UIKit
-import React
 
-@objc(LegacySpreadsheetView)
-final class LegacySpreadsheetView: UIView {
-  @objc var data: NSArray = [] {
-    didSet { reloadFromReactNative() }
-  }
+@objc protocol SpreadsheetContentViewDelegate: AnyObject {
+  @objc(spreadsheetContentView:didPressRow:column:value:valueType:)
+  func spreadsheetContentView(
+    _ spreadsheetContentView: SpreadsheetContentView,
+    didPressRow row: Int,
+    column: Int,
+    value: String,
+    valueType: String
+  )
+}
 
-  @objc var config: NSDictionary = [:] {
-    didSet { reloadFromReactNative() }
-  }
+@objc(SpreadsheetContentView)
+final class SpreadsheetContentView: UIView {
+  @objc weak var delegate: SpreadsheetContentViewDelegate?
 
-  @objc var onCellPress: RCTBubblingEventBlock?
-
+  private var data: NSArray = []
+  private var config: NSDictionary = [:]
   private let table = SpreadsheetView()
-  private let reuseIdentifier = "LegacySpreadsheetCell"
+  private let reuseIdentifier = "SpreadsheetCell"
+  private var reloadPending = false
+  private var hasCompletedInitialReload = false
 
   override init(frame: CGRect) {
     super.init(frame: frame)
@@ -26,12 +32,53 @@ final class LegacySpreadsheetView: UIView {
     configureTable()
   }
 
+  @objc(updateWithData:config:)
+  func update(data: NSArray, config: NSDictionary) {
+    let applyUpdate = { [weak self] in
+      guard let self else { return }
+      self.data = data
+      self.config = config
+      self.applyTableConfiguration()
+      self.reloadPending = true
+      self.setNeedsLayout()
+    }
+
+    if Thread.isMainThread {
+      applyUpdate()
+    } else {
+      DispatchQueue.main.async(execute: applyUpdate)
+    }
+  }
+
+  override func layoutSubviews() {
+    super.layoutSubviews()
+
+    guard reloadPending,
+          bounds.width > 0,
+          bounds.height > 0,
+          table.bounds.width > 0,
+          table.bounds.height > 0 else {
+      return
+    }
+
+    reloadPending = false
+    table.reloadData()
+
+    // Fabric can deliver props before the native view has its final frame.
+    // Reloading at that point may leave SpreadsheetView clamped to its
+    // right-most horizontal offset once Auto Layout supplies the real size.
+    if !hasCompletedInitialReload {
+      hasCompletedInitialReload = true
+      table.contentOffset = .zero
+    }
+  }
+
   private func configureTable() {
     backgroundColor = .white
     table.dataSource = self
     table.delegate = self
     table.register(
-      LegacySpreadsheetCell.self,
+      SpreadsheetCell.self,
       forCellWithReuseIdentifier: reuseIdentifier
     )
     addSubview(table)
@@ -41,16 +88,6 @@ final class LegacySpreadsheetView: UIView {
     }
 
     applyTableConfiguration()
-  }
-
-  private func reloadFromReactNative() {
-    // React Native normally sets view properties on the main queue. Keeping this
-    // dispatch also makes direct/native property updates safe.
-    DispatchQueue.main.async { [weak self] in
-      guard let self else { return }
-      self.applyTableConfiguration()
-      self.table.reloadData()
-    }
   }
 
   private func applyTableConfiguration() {
@@ -71,29 +108,20 @@ final class LegacySpreadsheetView: UIView {
     return max(0, integerValue("columnCount", default: firstRowCount))
   }
 
-  private func value(at indexPath: IndexPath) -> Any? {
+  private func cellInfo(at indexPath: IndexPath) -> (value: String, type: String) {
     guard indexPath.row >= 0,
           indexPath.row < data.count,
           let row = data[indexPath.row] as? NSArray,
           indexPath.column >= 0,
-          indexPath.column < row.count else {
-      return nil
+          indexPath.column < row.count,
+          let cell = row[indexPath.column] as? NSDictionary else {
+      return ("", "null")
     }
 
-    let value = row[indexPath.column]
-    return value is NSNull ? nil : value
-  }
-
-  private func displayText(for value: Any?) -> String {
-    guard let value else { return "" }
-    if let string = value as? String { return string }
-    if let number = value as? NSNumber {
-      if CFGetTypeID(number) == CFBooleanGetTypeID() {
-        return number.boolValue ? "true" : "false"
-      }
-      return number.stringValue
-    }
-    return String(describing: value)
+    return (
+      cell["value"] as? String ?? "",
+      cell["valueType"] as? String ?? "string"
+    )
   }
 
   private func isHeader(_ indexPath: IndexPath) -> Bool {
@@ -135,7 +163,7 @@ final class LegacySpreadsheetView: UIView {
   }
 }
 
-extension LegacySpreadsheetView: SpreadsheetViewDataSource {
+extension SpreadsheetContentView: SpreadsheetViewDataSource {
   func numberOfColumns(in spreadsheetView: SpreadsheetView) -> Int {
     numberOfColumns
   }
@@ -183,13 +211,13 @@ extension LegacySpreadsheetView: SpreadsheetViewDataSource {
     guard let cell = spreadsheetView.dequeueReusableCell(
       withReuseIdentifier: reuseIdentifier,
       for: indexPath
-    ) as? LegacySpreadsheetCell else {
+    ) as? SpreadsheetCell else {
       return nil
     }
 
     let header = isHeader(indexPath)
     cell.render(
-      text: displayText(for: value(at: indexPath)),
+      text: cellInfo(at: indexPath).value,
       fontSize: numberValue("fontSize", default: 15),
       textColor: colorValue("textColor", default: UIColor(hex: "#172033")!),
       backgroundColor: colorValue(
@@ -206,16 +234,19 @@ extension LegacySpreadsheetView: SpreadsheetViewDataSource {
   }
 }
 
-extension LegacySpreadsheetView: SpreadsheetViewDelegate {
+extension SpreadsheetContentView: SpreadsheetViewDelegate {
   func spreadsheetView(
     _ spreadsheetView: SpreadsheetView,
     didSelectItemAt indexPath: IndexPath
   ) {
-    onCellPress?([
-      "row": indexPath.row,
-      "column": indexPath.column,
-      "value": value(at: indexPath) ?? NSNull(),
-    ])
+    let cell = cellInfo(at: indexPath)
+    delegate?.spreadsheetContentView(
+      self,
+      didPressRow: indexPath.row,
+      column: indexPath.column,
+      value: cell.value,
+      valueType: cell.type
+    )
   }
 }
 

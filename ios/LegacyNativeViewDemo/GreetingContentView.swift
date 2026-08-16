@@ -1,15 +1,13 @@
 import UIKit
-import React
 
-@objc(LegacyGreetingView)
-final class LegacyGreetingView: UIView {
-  @objc var title: NSString? {
-    didSet {
-      titleLabel.text = title as String?
-    }
-  }
+@objc protocol GreetingContentViewDelegate: AnyObject {
+  @objc(greetingContentView:didPressWithCount:)
+  func greetingContentView(_ view: GreetingContentView, didPressWithCount count: Int)
+}
 
-  @objc var onPress: RCTBubblingEventBlock?
+@objc(GreetingContentView)
+final class GreetingContentView: UIView {
+  @objc weak var delegate: GreetingContentViewDelegate?
 
   private let titleLabel = UILabel()
   private let button = UIButton(type: .system)
@@ -23,6 +21,11 @@ final class LegacyGreetingView: UIView {
   required init?(coder: NSCoder) {
     super.init(coder: coder)
     configureView()
+  }
+
+  @objc(updateTitle:)
+  func update(title: String) {
+    titleLabel.text = title
   }
 
   private func configureView() {
@@ -63,6 +66,6 @@ final class LegacyGreetingView: UIView {
   @objc private func handlePress() {
     count += 1
     button.setTitle("Swift 已调用 \(count) 次", for: .normal)
-    onPress?(["count": count])
+    delegate?.greetingContentView(self, didPressWithCount: count)
   }
 }
