@@ -1,39 +1,55 @@
 # LegacyNativeViewDemo
 
-这是一个 React Native 0.80.3 **旧架构**示例，演示如何使用旧 Bridge 把 Swift `UIView` 暴露给 JavaScript。项目还包含一个由 `SpreadsheetView` 渲染、使用 SnapKit 布局 Cell 的原生表格。
+这是一个 React Native 0.80.3 **新架构** iOS 示例，演示如何使用 Fabric 和 Codegen 将 Swift `UIView` 暴露给 React Native。
 
-## 示例的数据流
+项目包含两个 Fabric Native Component：
+
+- `RNSpreadsheetView`：由 SpreadsheetView 渲染、使用 SnapKit 布局 Cell 的 Swift 原生表格；
+- `RNGreetingView`：简单的 Swift 原生交互 View。
+
+## 表格数据流
 
 ```text
-JavaScript title prop
+React Native data + config
         ↓
-requireNativeComponent("LegacyGreetingView")
+SpreadsheetViewNativeComponent.ts
+        ↓ Codegen
+C++ Props / EventEmitter / ComponentDescriptor
         ↓
-Objective-C RCT_EXPORT_VIEW_PROPERTY
+RCTSpreadsheetView.mm
         ↓
-Swift LegacyGreetingView.title
-
-Swift button tap
+SpreadsheetContentView.swift
         ↓
-RCTBubblingEventBlock onPress
-        ↓
-JavaScript event.nativeEvent.count
+SpreadsheetView + SnapKit
 ```
 
-Swift 本身不能展开 React Native 的 Objective-C 导出宏，所以这里保留了一个很小的 `.m` 文件作为导出层；View 和 ViewManager 的实际实现仍然都是 Swift。
+`config` 采用单一对象形式（方案 A），支持行列数、行列尺寸、冻结行列、表头范围、选择开关、字体、网格和配色。
+
+点击 Cell 后，Swift 通过 Objective-C++ Fabric 包装层调用 Codegen 生成的 `onCellPress` EventEmitter，React Native 收到：
+
+```ts
+{
+  row: number;
+  column: number;
+  value: string | number | boolean | null;
+}
+```
 
 ## 关键文件
 
-- `src/NativeGreetingView.tsx`：JS/TS 原生组件声明。
-- `ios/LegacyNativeViewDemo/LegacyGreetingView.swift`：普通 Swift `UIView`。
-- `ios/LegacyNativeViewDemo/LegacyGreetingViewManager.swift`：旧架构 `RCTViewManager`。
-- `ios/LegacyNativeViewDemo/LegacyGreetingViewManager.m`：向 Bridge 导出属性和事件。
-- `src/NativeSpreadsheetView.tsx`：RN 表格数据、配置与点击事件类型。
-- `ios/LegacyNativeViewDemo/LegacySpreadsheetView.swift`：SpreadsheetView 数据源、配置和点击回调。
-- `ios/LegacyNativeViewDemo/LegacySpreadsheetCell.swift`：使用 SnapKit 布局文字的原生 Cell。
-- `ios/LegacyNativeViewDemo/LegacySpreadsheetViewManager.m`：旧架构表格导出层。
-- `ios/Podfile`：通过 `RCT_NEW_ARCH_ENABLED=0` 明确关闭 iOS 新架构。
-- `android/gradle.properties`：通过 `newArchEnabled=false` 关闭 Android 新架构。
+- `specs/SpreadsheetViewNativeComponent.ts`：表格 Fabric Props 与事件 Spec；
+- `specs/GreetingViewNativeComponent.ts`：Greeting Fabric Spec；
+- `src/NativeSpreadsheetView.tsx`：保持原有公共 API，并适配 Codegen 数据类型；
+- `ios/LegacyNativeViewDemo/RCTSpreadsheetView.mm`：C++ Props、Swift 数据与 Fabric EventEmitter 的适配层；
+- `ios/LegacyNativeViewDemo/SpreadsheetContentView.swift`：纯 Swift 表格实现；
+- `ios/LegacyNativeViewDemo/SpreadsheetCell.swift`：使用 SnapKit 布局的原生 Cell；
+- `package.json`：`codegenConfig` 和 Fabric Component Provider 映射；
+- `ios/Podfile`：通过 `RCT_NEW_ARCH_ENABLED=1` 开启 iOS 新架构。
+
+完整迁移说明见：
+
+- [迁移前设计说明](doc/legacy-to-new-architecture-overview.md)
+- [新架构迁移实施说明](doc/new-architecture-implementation.md)
 
 ## 运行 iOS
 
@@ -53,16 +69,4 @@ npm run ios
 
 也可以使用 Xcode 打开 `ios/LegacyNativeViewDemo.xcworkspace` 后运行。
 
-> 这个项目故意停留在旧架构，仅用于理解旧代码和练习迁移。生产项目应迁移到 Fabric、Codegen 和新架构。
-
-## 表格 RN 接口
-
-`data` 是二维数组；`config` 支持行列数、默认/单独行列尺寸、冻结行列、表头范围、选择开关、字体、网格和配色。点击 Cell 后，`onCellPress` 返回：
-
-```ts
-{
-  row: number;
-  column: number;
-  value: string | number | boolean | null;
-}
-```
+> 当前自定义 Fabric 组件实现仅包含 iOS。Android 已开启 React Native 新架构，但尚未实现对应的 Android 原生表格组件。
